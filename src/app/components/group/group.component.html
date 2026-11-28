@@ -4,10 +4,8 @@
     <span class="muted">{{ group.description }}</span>
   </summary>
   <div class="grid">
-    <app-tile
-      *ngFor="let technique of group.techniques"
-      [technique]="technique"
-      (preview)="previewVideo.emit($event)"
-    ></app-tile>
+    @for (technique of group.techniques; track technique) {
+      <app-tile [technique]="technique" (preview)="previewVideo.emit($event)"></app-tile>
+    }
   </div>
 </details>
