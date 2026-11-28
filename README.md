@@ -9,7 +9,7 @@ Live site: https://toussaintj.github.io/1DAN/
 
 ## Getting started
 
-Requires Node 20 (see `.nvmrc`).
+Requires Node 24 (see `.nvmrc`).
 
 ```sh
 npm ci
