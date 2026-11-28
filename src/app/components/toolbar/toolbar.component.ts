@@ -13,7 +13,6 @@ import { Subscription, debounceTime, distinctUntilChanged } from 'rxjs';
 
 @Component({
   selector: 'app-toolbar',
-  standalone: true,
   imports: [CommonModule, ReactiveFormsModule],
   templateUrl: './toolbar.component.html',
   styleUrls: ['./toolbar.component.scss'],

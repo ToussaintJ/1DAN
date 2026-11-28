@@ -5,7 +5,6 @@ import { Technique } from '../../models/technique';
 
 @Component({
   selector: 'app-tile',
-  standalone: true,
   imports: [CommonModule, FormsModule],
   templateUrl: './tile.component.html',
   styleUrls: ['./tile.component.scss'],

@@ -5,7 +5,6 @@ import { TileComponent } from '../tile/tile.component';
 
 @Component({
   selector: 'app-group',
-  standalone: true,
   imports: [CommonModule, TileComponent],
   templateUrl: './group.component.html',
   styleUrls: ['./group.component.scss'],

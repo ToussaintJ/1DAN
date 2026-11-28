@@ -60,10 +60,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "judo-app:build:production"
+              "buildTarget": "judo-app:build:production"
             },
             "development": {
-              "browserTarget": "judo-app:build:development"
+              "buildTarget": "judo-app:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -71,7 +71,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "judo-app:build"
+            "buildTarget": "judo-app:build"
           }
         },
         "test": {

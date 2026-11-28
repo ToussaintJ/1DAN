@@ -5,7 +5,6 @@ import { VideoModalService } from '../../services/video-modal.service';
 
 @Component({
   selector: 'app-video-modal',
-  standalone: true,
   imports: [CommonModule],
   templateUrl: './video-modal.component.html',
   styleUrls: ['./video-modal.component.scss'],
