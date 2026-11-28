@@ -198,7 +198,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=i1vdi8hEAPU',
-        searchUrl: 'https://www.youtube.com/watch?v=i1vdi8hEAPU',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Te+guruma',
       },
       {
         tags: ['morote-gari', 'double', 'ramassage', 'te-waza'],
@@ -351,6 +351,15 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         embedUrl: 'https://www.youtube.com/watch?v=c-A_nP7mKAc',
       },
       {
+        tags: ['o-uchi-gari', 'grand', 'fauchage', 'interieur', 'ashi-waza'],
+        name: 'O-uchi-gari',
+        translation: 'Grand fauchage intérieur',
+        meta: 'Vidéo : Kodokan',
+        dan: '1er dan',
+        videoUrl: 'https://www.youtube.com/watch?v=0itJFhV9pDQ',
+        embedUrl: 'https://www.youtube.com/watch?v=0itJFhV9pDQ',
+      },
+      {
         tags: ['o-guruma', 'grande', 'roue', 'ashi-waza'],
         name: 'O-guruma',
         translation: 'Grande roue',
@@ -472,7 +481,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=3b9Me3Fohpk',
-        searchUrl: 'https://www.youtube.com/watch?v=3b9Me3Fohpk',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Tani+otoshi',
       },
       {
         tags: ['yoko-guruma', 'roue', 'cote', 'sutemi-waza'],
@@ -481,7 +490,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=MehP6I5cY2c',
-        searchUrl: 'https://www.youtube.com/watch?v=MehP6I5cY2c',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Yoko+guruma',
       },
       {
         tags: ['yoko-gake', 'accrochage', 'cote', 'sutemi-waza'],
@@ -490,7 +499,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=tP1Sj1uDfSo',
-        searchUrl: 'https://www.youtube.com/watch?v=tP1Sj1uDfSo',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Yoko+gake',
       },
       {
         tags: ['ko-uchi-makikomi', 'enroulement', 'interieur', 'sutemi-waza'],
@@ -503,13 +512,13 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         searchUrl: 'https://www.youtube.com/results?search_query=Ko+uchi+makikomi',
       },
       {
-        tags: ['yoko-tomo-nage', 'cercle', 'lateral', 'sutemi-waza'],
-        name: 'Yoko-tomo-nage',
+        tags: ['yoko-tomoe-nage', 'cercle', 'lateral', 'sutemi-waza'],
+        name: 'Yoko-tomoe-nage',
         translation: 'Projection circulaire latérale',
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=9-byceOifXo',
-        searchUrl: 'https://www.youtube.com/watch?v=9-byceOifXo',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Yoko+tomoe+nage',
       },
       {
         tags: ['uki-waza', 'technique', 'flottante', 'sutemi-waza'],
@@ -518,7 +527,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=weVOpJ63gII',
-        searchUrl: 'https://www.youtube.com/watch?v=weVOpJ63gII',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Uki+waza',
       },
       {
         tags: ['soto-makikomi', 'enroulement', 'exterieur', 'sutemi-waza'],
@@ -527,7 +536,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '3e dan',
         videoUrl: 'https://www.youtube.com/watch?v=bWG9O1BVKtQ',
-        searchUrl: 'https://www.youtube.com/watch?v=bWG9O1BVKtQ',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Soto+makikomi',
       },
       {
         tags: ['harai-makikomi', 'enroulement', 'balayage', 'sutemi-waza'],
@@ -536,7 +545,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '3e dan',
         videoUrl: 'https://www.youtube.com/watch?v=VBaHzKaCXss',
-        searchUrl: 'https://www.youtube.com/watch?v=VBaHzKaCXss',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Harai+makikomi',
       },
       {
         tags: ['yoko-wakare', 'separation', 'cote', 'sutemi-waza'],
@@ -545,7 +554,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '3e dan',
         videoUrl: 'https://www.youtube.com/watch?v=bp1tscHlePI',
-        searchUrl: 'https://www.youtube.com/watch?v=bp1tscHlePI',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Yoko+wakare',
       },
       {
         tags: ['yoko-otoshi', 'chute', 'cote', 'sutemi-waza'],
@@ -555,7 +564,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         dan: '3e dan',
         videoUrl: 'https://www.youtube.com/watch?v=MnNG67pF_a0',
         embedUrl: 'https://www.youtube.com/embed/MnNG67pF_a0',
-        searchUrl: 'https://www.youtube.com/watch?v=MnNG67pF_a0',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Yoko+otoshi',
       },
       {
         tags: ['tawara-gaeshi', 'renversement', 'ballot', 'sutemi-waza'],
@@ -670,7 +679,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=i9VUQhqxYJU',
-        searchUrl: 'https://www.youtube.com/watch?v=i9VUQhqxYJU',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Kuzure+tate+shiho+gatame',
       },
       {
         tags: [
@@ -687,7 +696,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=BzA9mEs_xdk',
-        searchUrl: 'https://www.youtube.com/watch?v=BzA9mEs_xdk',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Kuzure+yoko+shiho+gatame',
       },
       {
         tags: ['makura-gesa-gatame', 'controle', 'lateral', 'oreiller', 'immobilisation'],
@@ -696,7 +705,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '3e dan',
         videoUrl: 'https://www.youtube.com/watch?v=k9MYaHbYqnQ',
-        searchUrl: 'https://www.youtube.com/watch?v=k9MYaHbYqnQ',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Makura+gesa+gatame',
       },
       {
         tags: ['kata-gatame', 'controle', 'epaule', 'immobilisation'],
@@ -757,7 +766,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '1er dan',
         videoUrl: 'https://www.youtube.com/watch?v=EiqyoVcIAi8',
-        searchUrl: 'https://www.youtube.com/watch?v=EiqyoVcIAi8',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Okuri+eri+jime',
       },
       {
         tags: ['sankaku-jime', 'triangle', 'etranglement', 'ne-waza'],
@@ -766,7 +775,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=lq1CUBRAm7s',
-        searchUrl: 'https://www.youtube.com/watch?v=lq1CUBRAm7s',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Sankaku+jime',
       },
       {
         tags: ['kata-ha-jime', 'etranglement', 'bras', 'ne-waza'],
@@ -775,7 +784,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=yaTGgRjnwB8',
-        searchUrl: 'https://www.youtube.com/watch?v=yaTGgRjnwB8',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Kata+ha+jime',
       },
       {
         tags: ['kata-te-jime', 'etranglement', 'une main', 'ne-waza'],
@@ -784,7 +793,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=cHeIs-fSqwE',
-        searchUrl: 'https://www.youtube.com/watch?v=cHeIs-fSqwE',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Kata+te+jime',
       },
       {
         tags: ['sode-guruma-jime', 'etranglement', 'manche', 'ne-waza'],
@@ -793,7 +802,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=E3nvQzClcAU',
-        searchUrl: 'https://www.youtube.com/watch?v=E3nvQzClcAU',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Sode+guruma+jime',
       },
       {
         tags: ['morote-jime', 'etranglement', 'deux mains', 'ne-waza'],
@@ -802,7 +811,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '3e dan',
         videoUrl: 'https://www.youtube.com/watch?v=VbW71vPdZmg',
-        searchUrl: 'https://www.youtube.com/watch?v=VbW71vPdZmg',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Morote+jime',
       },
       {
         tags: ['tsukkomi-jime', 'etranglement', 'poussee', 'ne-waza'],
@@ -811,7 +820,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '3e dan',
         videoUrl: 'https://www.youtube.com/watch?v=dKKpnD3eLcY',
-        searchUrl: 'https://www.youtube.com/watch?v=dKKpnD3eLcY',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Tsukkomi+jime',
       },
       {
         tags: ['ashi-gatame-jime', 'etranglement', 'jambe', 'ne-waza'],
@@ -820,7 +829,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '3e dan',
         videoUrl: 'https://www.youtube.com/watch?v=VpRamO8vKYY',
-        searchUrl: 'https://www.youtube.com/watch?v=VpRamO8vKYY',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Ashi+gatame+jime',
       },
       {
         tags: ['ryo-te-jime', 'etranglement', 'double', 'ne-waza'],
@@ -829,7 +838,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '3e dan',
         videoUrl: 'https://www.youtube.com/watch?v=-RHC4V7TQiY',
-        searchUrl: 'https://www.youtube.com/watch?v=-RHC4V7TQiY',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Ryo+te+jime',
       },
     ],
     id: 'shime-waza',
@@ -848,9 +857,9 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         embedUrl: 'https://www.youtube.com/watch?v=OWgSOlCuMXw',
       },
       {
-        tags: ['ude-hishigi-ude-garami', 'cle', 'de', 'bras', 'enroulement', 'ne-waza', 'kimura'],
-        name: 'Ude-hishigi-ude-garami',
-        translation: 'Clé de bras en enroulement',
+        tags: ['ude-hishigi-ude-gatame', 'ude-gatame', 'cle', 'coude', 'bras', 'tendu', 'ne-waza'],
+        name: 'Ude-hishigi-ude-gatame',
+        translation: 'Clé de coude, bras tendu',
         meta: 'Vidéo : Kodokan',
         dan: '1er dan',
         videoUrl: 'https://www.youtube.com/watch?v=SBf0aTma1VI',
@@ -863,7 +872,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '1er dan',
         videoUrl: 'https://www.youtube.com/watch?v=AIlTvZb4RlE',
-        searchUrl: 'https://www.youtube.com/watch?v=AIlTvZb4RlE',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Ude+garami',
       },
       {
         tags: ['ude-hishigi-hiza-gatame', 'cle', 'coude', 'genou', 'ne-waza'],
@@ -872,7 +881,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=H2HtAJdiJcE',
-        searchUrl: 'https://www.youtube.com/watch?v=H2HtAJdiJcE',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Ude+hishigi+hiza+gatame',
       },
       {
         tags: ['ude-hishigi-waki-gatame', 'cle', 'coude', 'aisselle', 'ne-waza'],
@@ -881,25 +890,28 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '2e dan',
         videoUrl: 'https://www.youtube.com/watch?v=8F5p1zuJRG0',
-        searchUrl: 'https://www.youtube.com/watch?v=8F5p1zuJRG0',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Ude+hishigi+waki+gatame',
       },
       {
         tags: ['ude-hishigi-ashi-gatame', 'cle', 'jambe', 'ne-waza'],
         name: 'Ude-hishigi-ashi-gatame',
         translation: 'Clé de bras avec la jambe',
-        meta: 'Vidéo : recherche recommandée',
+        meta: 'Vidéo : Kodokan',
         dan: '3e dan',
-        videoUrl: 'https://www.youtube.com/results?search_query=Ude+hishigi+ashi+gatame',
-        searchUrl: 'https://www.youtube.com/results?search_query=Ude+hishigi+ashi+gatame',
+        videoUrl: 'https://www.youtube.com/watch?v=ClY7g_pX-4s',
+        embedUrl: 'https://www.youtube.com/watch?v=ClY7g_pX-4s',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Ude+hishigi+ashi+gatame',
       },
       {
         tags: ['ude-hishigi-sankaku-gatame', 'cle', 'triangle', 'ne-waza'],
         name: 'Ude-hishigi-sankaku-gatame',
         translation: 'Clé de bras en triangle',
-        meta: 'Vidéo : recherche recommandée',
+        meta: 'Vidéo : Kodokan',
         dan: '3e dan',
-        videoUrl: 'https://www.youtube.com/watch?v=ClY7g_pX-4s',
-        searchUrl: 'https://www.youtube.com/watch?v=ClY7g_pX-4s',
+        videoUrl: 'https://www.youtube.com/watch?v=WefAmW4azhk',
+        embedUrl: 'https://www.youtube.com/watch?v=WefAmW4azhk',
+        searchUrl:
+          'https://www.youtube.com/results?search_query=Kodokan+Ude+hishigi+sankaku+gatame',
       },
       {
         tags: ['ude-hishigi-hara-gatame', 'cle', 'ventre', 'ne-waza'],
@@ -908,7 +920,7 @@ export const TECHNIQUE_GROUPS: TechniqueGroup[] = [
         meta: 'Vidéo : recherche recommandée',
         dan: '3e dan',
         videoUrl: 'https://www.youtube.com/watch?v=ZzEycg8R_9M',
-        searchUrl: 'https://www.youtube.com/watch?v=ZzEycg8R_9M',
+        searchUrl: 'https://www.youtube.com/results?search_query=Kodokan+Ude+hishigi+hara+gatame',
       },
     ],
     id: 'kansetsu-waza',
