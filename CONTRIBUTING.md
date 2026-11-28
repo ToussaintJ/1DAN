@@ -32,3 +32,12 @@ Unit tests use Jasmine and Karma and live next to the code as `*.spec.ts`. Add o
 ## Dependencies
 
 Dependabot opens weekly update PRs. Angular major versions are excluded from it and should be upgraded deliberately with `ng update`.
+
+## CI cost
+
+This repo is designed to cost $0 in GitHub Actions:
+
+- The repo is **public**, so standard GitHub-hosted runners are free with no minute limit. Making it private would bring the 2,000 free minutes/month cap and paid usage beyond it.
+- Only `ubuntu-latest` runners are used. Never add `macos-*` or larger runners: they are billed even on public repos in some cases and use minute multipliers on private ones.
+- Every job has a `timeout-minutes` cap, superseded CI runs are cancelled, and artifacts expire after a few days.
+- CI runs on PRs only; the deploy workflow does the build on merge to `main`.
