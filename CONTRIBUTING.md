@@ -38,6 +38,6 @@ Dependabot opens weekly update PRs. Angular major versions are excluded from it 
 This repo is designed to cost $0 in GitHub Actions:
 
 - The repo is **public**, so standard GitHub-hosted runners are free with no minute limit. Making it private would bring the 2,000 free minutes/month cap and paid usage beyond it.
-- Only `ubuntu-latest` runners are used. Never add `macos-*` or larger runners: they are billed even on public repos in some cases and use minute multipliers on private ones.
+- Only standard `ubuntu-latest` runners are used. Never use "larger runners" (billed even on public repos); macOS/Windows would also consume minutes at a 10x/2x rate if the repo ever went private.
 - Every job has a `timeout-minutes` cap, superseded CI runs are cancelled, and artifacts expire after a few days.
 - CI runs on PRs only; the deploy workflow does the build on merge to `main`.
