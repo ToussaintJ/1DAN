@@ -11,7 +11,10 @@ import { VideoModalService } from '../../services/video-modal.service';
   styleUrls: ['./video-modal.component.scss'],
 })
 export class VideoModalComponent {
-  constructor(public readonly modal: VideoModalService, private readonly sanitizer: DomSanitizer) {}
+  constructor(
+    public readonly modal: VideoModalService,
+    private readonly sanitizer: DomSanitizer,
+  ) {}
 
   close(): void {
     this.modal.close();

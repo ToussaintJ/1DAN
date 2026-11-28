@@ -12,7 +12,13 @@ import { VideoModalService } from '../../services/video-modal.service';
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [CommonModule, HeaderComponent, ToolbarComponent, GroupListComponent, VideoModalComponent],
+  imports: [
+    CommonModule,
+    HeaderComponent,
+    ToolbarComponent,
+    GroupListComponent,
+    VideoModalComponent,
+  ],
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.scss'],
 })
@@ -21,14 +27,19 @@ export class HomeComponent {
   readonly query = signal('');
   readonly selectedDan = signal('all');
   readonly openState = signal<Record<string, boolean>>(
-    this.groups.reduce((state, group, index) => ({ ...state, [group.id]: index === 0 }), {} as Record<string, boolean>),
+    this.groups.reduce(
+      (state, group, index) => ({ ...state, [group.id]: index === 0 }),
+      {} as Record<string, boolean>,
+    ),
   );
 
   readonly danOptions = Array.from(
     new Set(this.groups.flatMap((group) => group.techniques.map((technique) => technique.dan))),
   ).sort();
 
-  readonly filteredGroups = computed(() => filterTechniqueGroups(this.groups, this.query(), this.selectedDan()));
+  readonly filteredGroups = computed(() =>
+    filterTechniqueGroups(this.groups, this.query(), this.selectedDan()),
+  );
 
   constructor(private readonly videoModal: VideoModalService) {}
 

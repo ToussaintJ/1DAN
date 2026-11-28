@@ -1,9 +1,17 @@
 <article class="tile">
   <div class="title">
-    <h3><span class="jp">{{ technique.name }}</span> — {{ technique.translation }}</h3>
+    <h3>
+      <span class="jp">{{ technique.name }}</span> — {{ technique.translation }}
+    </h3>
   </div>
   <div class="actions">
-    <button class="btn-small" type="button" (click)="preview.emit(technique.embedUrl || technique.videoUrl)">Aperçu</button>
+    <button
+      class="btn-small"
+      type="button"
+      (click)="preview.emit(technique.embedUrl || technique.videoUrl)"
+    >
+      Aperçu
+    </button>
     <a
       *ngIf="technique.searchUrl"
       class="btn-small"
