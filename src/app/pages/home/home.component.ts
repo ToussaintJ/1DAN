@@ -11,7 +11,6 @@ import { VideoModalService } from '../../services/video-modal.service';
 
 @Component({
   selector: 'app-home',
-  standalone: true,
   imports: [
     CommonModule,
     HeaderComponent,

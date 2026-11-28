@@ -5,7 +5,6 @@ import { TechniqueGroup } from '../../models/technique';
 
 @Component({
   selector: 'app-group-list',
-  standalone: true,
   imports: [CommonModule, GroupComponent],
   templateUrl: './group-list.component.html',
   styleUrls: ['./group-list.component.scss'],
