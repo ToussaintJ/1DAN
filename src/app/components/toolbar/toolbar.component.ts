@@ -1,4 +1,12 @@
-import { Component, EventEmitter, Input, OnChanges, OnDestroy, Output, SimpleChanges } from '@angular/core';
+import {
+  Component,
+  EventEmitter,
+  Input,
+  OnChanges,
+  OnDestroy,
+  Output,
+  SimpleChanges,
+} from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
 import { Subscription, debounceTime, distinctUntilChanged } from 'rxjs';
@@ -31,7 +39,9 @@ export class ToolbarComponent implements OnDestroy, OnChanges {
     );
 
     this.sub.add(
-      this.danControl.valueChanges.pipe(distinctUntilChanged()).subscribe((value) => this.danChange.emit(value)),
+      this.danControl.valueChanges
+        .pipe(distinctUntilChanged())
+        .subscribe((value) => this.danChange.emit(value)),
     );
   }
 

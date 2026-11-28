@@ -4,3 +4,8 @@
 /.vscode
 /npm-debug.log*
 /yarn-error.log
+/dist
+/coverage
+
+.nx/cache
+.nx/workspace-data

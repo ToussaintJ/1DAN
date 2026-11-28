@@ -17,7 +17,13 @@ module.exports = function (config) {
     coverageReporter: {
       dir: join(__dirname, './coverage/judo-app'),
       subdir: '.',
-      reporters: [{ type: 'html' }, { type: 'text-summary' }],
+      reporters: [{ type: 'html' }, { type: 'lcovonly' }, { type: 'text-summary' }],
+    },
+    customLaunchers: {
+      ChromeHeadlessCI: {
+        base: 'ChromeHeadless',
+        flags: ['--no-sandbox'],
+      },
     },
     reporters: ['progress', 'kjhtml'],
     port: 9876,
