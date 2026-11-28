@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { VideoModalService } from '../../services/video-modal.service';
@@ -10,10 +10,8 @@ import { VideoModalService } from '../../services/video-modal.service';
   styleUrls: ['./video-modal.component.scss'],
 })
 export class VideoModalComponent {
-  constructor(
-    public readonly modal: VideoModalService,
-    private readonly sanitizer: DomSanitizer,
-  ) {}
+  readonly modal = inject(VideoModalService);
+  private readonly sanitizer = inject(DomSanitizer);
 
   close(): void {
     this.modal.close();
