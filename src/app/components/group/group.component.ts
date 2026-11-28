@@ -1,11 +1,11 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { TechniqueGroup } from '../../models/technique';
 import { TileComponent } from '../tile/tile.component';
 
 @Component({
   selector: 'app-group',
-  imports: [CommonModule, TileComponent],
+  imports: [TileComponent],
   templateUrl: './group.component.html',
   styleUrls: ['./group.component.scss'],
 })

@@ -1,5 +1,5 @@
 import { Component, computed, signal, inject } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { HeaderComponent } from '../../components/header/header.component';
 import { ToolbarComponent } from '../../components/toolbar/toolbar.component';
 import { GroupListComponent } from '../../components/group-list/group-list.component';
@@ -11,13 +11,7 @@ import { VideoModalService } from '../../services/video-modal.service';
 
 @Component({
   selector: 'app-home',
-  imports: [
-    CommonModule,
-    HeaderComponent,
-    ToolbarComponent,
-    GroupListComponent,
-    VideoModalComponent,
-  ],
+  imports: [HeaderComponent, ToolbarComponent, GroupListComponent, VideoModalComponent],
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.scss'],
 })

@@ -14,7 +14,9 @@
     <span>Filtrer par dan</span>
     <select [formControl]="danControl">
       <option value="all">Tous les dans</option>
-      <option *ngFor="let dan of danOptions" [value]="dan">{{ dan }}</option>
+      @for (dan of danOptions; track dan) {
+        <option [value]="dan">{{ dan }}</option>
+      }
     </select>
   </label>
   <button class="btn" type="button" (click)="toggleAll.emit()">Tout ouvrir / fermer</button>

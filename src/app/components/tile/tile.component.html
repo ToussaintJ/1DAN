@@ -12,17 +12,15 @@
     >
       Aperçu
     </button>
-    <a
-      *ngIf="technique.searchUrl"
-      class="btn-small"
-      [href]="technique.searchUrl"
-      target="_blank"
-      rel="noreferrer"
-    >
-      Chercher d'autres sources
-    </a>
+    @if (technique.searchUrl) {
+      <a class="btn-small" [href]="technique.searchUrl" target="_blank" rel="noreferrer">
+        Chercher d'autres sources
+      </a>
+    }
   </div>
-  <div class="chips" *ngIf="technique.dan || technique.tags?.length">
-    <span class="chip dan">{{ technique.dan }}</span>
-  </div>
+  @if (technique.dan || technique.tags?.length) {
+    <div class="chips">
+      <span class="chip dan">{{ technique.dan }}</span>
+    </div>
+  }
 </article>
