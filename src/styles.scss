@@ -17,8 +17,8 @@
 
 body {
   margin: 0;
-  background: radial-gradient(1200px 700px at 10% -10%, #1b2140 0, #0d1120 35%, #0b0d12 70%),
-    var(--bg);
+  background:
+    radial-gradient(1200px 700px at 10% -10%, #1b2140 0, #0d1120 35%, #0b0d12 70%), var(--bg);
   color: var(--text);
   font-family:
     system-ui,

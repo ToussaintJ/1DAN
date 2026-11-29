@@ -1,5 +1,5 @@
-import { Component, computed, signal } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, computed, signal, inject } from '@angular/core';
+
 import { HeaderComponent } from '../../components/header/header.component';
 import { ToolbarComponent } from '../../components/toolbar/toolbar.component';
 import { GroupListComponent } from '../../components/group-list/group-list.component';
@@ -11,18 +11,13 @@ import { VideoModalService } from '../../services/video-modal.service';
 
 @Component({
   selector: 'app-home',
-  standalone: true,
-  imports: [
-    CommonModule,
-    HeaderComponent,
-    ToolbarComponent,
-    GroupListComponent,
-    VideoModalComponent,
-  ],
+  imports: [HeaderComponent, ToolbarComponent, GroupListComponent, VideoModalComponent],
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.scss'],
 })
 export class HomeComponent {
+  private readonly videoModal = inject(VideoModalService);
+
   readonly groups = TECHNIQUE_GROUPS;
   readonly query = signal('');
   readonly selectedDan = signal('all');
@@ -40,8 +35,6 @@ export class HomeComponent {
   readonly filteredGroups = computed(() =>
     filterTechniqueGroups(this.groups, this.query(), this.selectedDan()),
   );
-
-  constructor(private readonly videoModal: VideoModalService) {}
 
   onQueryChange(value: string): void {
     this.query.set(value);

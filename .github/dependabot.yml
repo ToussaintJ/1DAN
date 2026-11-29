@@ -4,6 +4,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # Only propose releases that are at least two weeks old.
+    cooldown:
+      default-days: 14
     open-pull-requests-limit: 3
     groups:
       angular:
@@ -11,6 +14,7 @@ updates:
           - '@angular/*'
           - '@angular-devkit/*'
           - '@angular-eslint/*'
+          - 'angular-eslint'
           - 'zone.js'
           - 'typescript'
       dev-tooling:
@@ -19,18 +23,31 @@ updates:
           - '@angular/*'
           - '@angular-devkit/*'
           - '@angular-eslint/*'
+          - 'angular-eslint'
+          - 'zone.js'
           - 'typescript'
     ignore:
-      # Angular major upgrades should be done deliberately with `ng update`.
+      # Angular major upgrades are done deliberately with `ng update`, and the
+      # toolchain (angular-eslint, TypeScript, zone.js) must move with them.
       - dependency-name: '@angular/*'
         update-types: ['version-update:semver-major']
       - dependency-name: '@angular-devkit/*'
         update-types: ['version-update:semver-major']
+      - dependency-name: '@angular-eslint/*'
+        update-types: ['version-update:semver-major']
+      - dependency-name: 'angular-eslint'
+        update-types: ['version-update:semver-major']
+      - dependency-name: 'typescript'
+        update-types: ['version-update:semver-major', 'version-update:semver-minor']
+      - dependency-name: 'zone.js'
+        update-types: ['version-update:semver-major', 'version-update:semver-minor']
 
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: monthly
+    cooldown:
+      default-days: 14
     groups:
       actions:
         patterns: ['*']

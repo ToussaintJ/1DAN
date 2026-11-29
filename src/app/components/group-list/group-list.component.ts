@@ -1,12 +1,11 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { GroupComponent } from '../group/group.component';
 import { TechniqueGroup } from '../../models/technique';
 
 @Component({
   selector: 'app-group-list',
-  standalone: true,
-  imports: [CommonModule, GroupComponent],
+  imports: [GroupComponent],
   templateUrl: './group-list.component.html',
   styleUrls: ['./group-list.component.scss'],
 })

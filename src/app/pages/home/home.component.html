@@ -9,19 +9,18 @@
   ></app-toolbar>
 
   <section class="content container">
-    <ng-container *ngIf="filteredGroups().length; else empty">
+    @if (filteredGroups().length) {
       <app-group-list
         [groups]="filteredGroups()"
         [openState]="openState()"
         (openChange)="onOpenChange($event)"
         (previewVideo)="openPreview($event)"
       ></app-group-list>
-    </ng-container>
-    <ng-template #empty>
+    } @else {
       <div class="empty">
         <p>Aucune technique trouvée pour cette recherche.</p>
       </div>
-    </ng-template>
+    }
   </section>
 </div>
 <app-video-modal></app-video-modal>
